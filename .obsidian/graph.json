@@ -1,0 +1,86 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "path:Neurotrauma/Information  ",
+      "color": {
+        "a": 1,
+        "rgb": 2628814
+      }
+    },
+    {
+      "query": "path:Neurotrauma/Symptoms  ",
+      "color": {
+        "a": 1,
+        "rgb": 14725458
+      }
+    },
+    {
+      "query": "path:\"Neurotrauma/Head and Brain\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 13708846
+      }
+    },
+    {
+      "query": "path:Neurotrauma/Lungs  ",
+      "color": {
+        "a": 1,
+        "rgb": 5431378
+      }
+    },
+    {
+      "query": "path:Neurotrauma/Heart  ",
+      "color": {
+        "a": 1,
+        "rgb": 624220
+      }
+    },
+    {
+      "query": "path:Neurotrauma/Torso  ",
+      "color": {
+        "a": 1,
+        "rgb": 5403425
+      }
+    },
+    {
+      "query": "path:Neurotrauma/Extremities  ",
+      "color": {
+        "a": 1,
+        "rgb": 14374645
+      }
+    },
+    {
+      "query": "path:Neurotrauma/Bones  ",
+      "color": {
+        "a": 1,
+        "rgb": 16777215
+      }
+    },
+    {
+      "query": "path:\"Neurotrauma/Any bodypart\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14998801
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.5,
+  "repelStrength": 7.70833333333333,
+  "linkStrength": 1,
+  "linkDistance": 30,
+  "scale": 0.4444444444444436,
+  "close": true
+}

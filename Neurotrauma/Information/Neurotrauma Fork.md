@@ -1,0 +1,9 @@
+#Information 
+
+![[Neurotrauma-Fork.png]]
+
+Welcome to the guide page of [Neurotrauma Fork](https://steamcommunity.com/sharedfiles/filedetails/?id=3190189044 "https://steamcommunity.com/sharedfiles/filedetails/?id=3190189044").
+
+This fork differs in slight ways from the old Neurotrauma, with minor additions, bugfixes and general QoL improvements and continued development.
+
+If you have any further questions or want to participate in mod development you can join [the discord server](https://discord.gg/4Yku7qPCYN "https://discord.gg/4Yku7qPCYN").
